@@ -5,7 +5,7 @@
    contain the root **toctree** directive.
 
 ###############################
- survivalpredict documentation
+ Survivalpredict documentation
 ###############################
 
 Survivalpredict is a Python package for survival analysis with a
@@ -70,24 +70,34 @@ Survivalpredict makes some assumptions:
 -  When calling **predict** on an estimator, columns of the output will
    correspond to all times till max time, starting at time 1.
 
-.. toctree::
-    :maxdepth: 2
-    :titlesonly:
-    :caption: Walkthroughs:
 
-    General Walkthrough<_collections/notebooks/survivalpredict_walkthrough_demo.ipynb>
-    Interfacing With Scikit-learn<_collections/notebooks/demo_sklearn_interface.ipynb>
-    Survival inference with PyMC<../_collections/notebooks/survival_inference_with_pymc.ipynb>
 
 .. toctree::
-    :maxdepth: 2
-    :titlesonly:
-    :caption: API:
+   :maxdepth: 1
+   :hidden:
 
-    api/datasets
-    api/estimators
-    api/metrics
-    api/model_selection
-    api/pipeline
-    api/strata_preprocessing
-    api/validation
+   Walkthroughs <walkthroughs/index>
+   API Reference <api/index>
+
+.. ## Walkthroughs
+
+.. .. toctree::
+..     :maxdepth: 2
+..     :titlesonly:
+..     :caption: Walkthroughs:
+
+..     walkthroughs/index
+
+..     General Walkthrough<_collections/notebooks/survivalpredict_walkthrough_demo.ipynb>
+..     Interfacing With Scikit-learn<_collections/notebooks/demo_sklearn_interface.ipynb>
+..     Survival inference with PyMC<../_collections/notebooks/survival_inference_with_pymc.ipynb>
+
+
+.. ## API
+
+.. .. toctree::
+..     :maxdepth: 2
+..     :titlesonly:
+..     :caption: API:
+
+..     api/index

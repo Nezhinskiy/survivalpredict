@@ -50,8 +50,38 @@ nb_execution_mode = 'off'
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#options-for-html-output
 
 html_static_path = ['_static']
-html_theme = "furo"
+#html_theme = "furo"
 html_short_title = "survivalpredict"
+html_theme = "pydata_sphinx_theme"
+html_logo = "_static/logo.svg"
+html_favicon = "_static/logo.svg"
+html_theme_options = {
+    "logo": {
+        "image_dark": "_static/logo_dark.svg",
+        "image_light": "_static/logo.svg",
+
+    },
+
+    "icon_links": [
+
+        {
+            "name": "GitHub",
+            "url": "https://github.com/pr38/survivalpredict",
+            "icon": "fa-brands fa-github",
+        },
+        {
+            "name": "PyPI",
+            "url": "https://pypi.org/project/survivalpredict",
+            "icon": "fa-custom fa-pypi",
+        },
+
+    ],
+
+
+   # "show_toc_level": 1,
+   # "navbar_align": "left",
+}
+
 
 
 ##########
